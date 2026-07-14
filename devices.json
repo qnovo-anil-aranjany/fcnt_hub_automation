@@ -1,0 +1,19 @@
+{
+  "hub_interface": [
+    {
+      "hub_port": "COM3",
+      "devices": [
+        {
+          "device_id": "N2FM120269",
+          "port": 5,
+          "name": "Phone_2"
+        },
+        {
+          "device_id": "N2FM120178",
+          "port": 3,
+          "name": "Phone_1"
+        }
+      ]
+    }
+  ]
+}
